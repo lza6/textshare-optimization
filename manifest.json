@@ -1,0 +1,18 @@
+{
+  "name": "TextShare 旗舰版",
+  "short_name": "TextShare",
+  "description": "安全、实时、高端的文本共享平台。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#6366f1",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
